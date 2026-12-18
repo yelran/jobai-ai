@@ -1,5 +1,5 @@
 
-## IT 채용공고 자동 수집 · AI 적합도 매칭 · 실시간 알림 서비스
+# IT 채용공고 자동 수집 · AI 적합도 매칭 · 실시간 알림 서비스
 
 <p>
   <a href="https://app.jobai.site/"><img src="https://img.shields.io/badge/🔗 서비스 바로가기-6C5CE7?style=for-the-badge&logoColor=white"></a>
